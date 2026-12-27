@@ -1,6 +1,6 @@
 
 <h2 align="left">Hi 👋! My name is Vishal Kumar and I'm a Endpoint Management Engineer | Intune | SCCM | Autopilot | PowerShell | Application Packaging</h2>
-
+<!--
 ###
 
 <div align="center">
@@ -46,7 +46,7 @@
 <br clear="both">
 
 ###
-<!--
+
 **vishalkumar8532/vishalkumar8532** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
